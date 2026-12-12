@@ -1,0 +1,558 @@
+{
+  "answer_model": "smollm2:135m-instruct-q4_K_M",
+  "embedding_model": "all-minilm:22m",
+  "top_k": 4,
+  "minimum_similarity": 0.4,
+  "documents": 8,
+  "chunks": 24,
+  "questions": 12,
+  "answerable_questions": 10,
+  "expected_sources_recalled": 10,
+  "mean_source_recall": 1.0,
+  "answer_checks_passed": 10,
+  "answers_using_excerpt": 8,
+  "expected_citations_covered": 10,
+  "unsupported_questions": 2,
+  "correct_abstentions": 2,
+  "mean_question_seconds": 0.48,
+  "results": [
+    {
+      "id": "Q01",
+      "question": "How long does Mercury take to travel once around the Sun?",
+      "expected_answer": "About 88 Earth days.",
+      "expected_sources": [
+        "mercury.txt"
+      ],
+      "required_patterns": [
+        "\\b88\\b",
+        "days"
+      ],
+      "reply": "In its elongated orbit, Mercury circles the Sun in about 88 Earth days.",
+      "used_excerpt": true,
+      "retrieved_passages": [
+        {
+          "source": "mercury.txt",
+          "passage": 2,
+          "similarity": 0.6776
+        },
+        {
+          "source": "mercury.txt",
+          "passage": 3,
+          "similarity": 0.4814
+        },
+        {
+          "source": "venus.txt",
+          "passage": 3,
+          "similarity": 0.4388
+        },
+        {
+          "source": "mercury.txt",
+          "passage": 1,
+          "similarity": 0.4276
+        }
+      ],
+      "citations": [
+        1
+      ],
+      "cited_sources": [
+        "mercury.txt"
+      ],
+      "source_recall": 1.0,
+      "expected_citations_covered": true,
+      "answer_check_passed": true,
+      "seconds": 0.47
+    },
+    {
+      "id": "Q02",
+      "question": "What makes Venus the hottest planet?",
+      "expected_answer": "Its dense, carbon dioxide-rich atmosphere traps heat through a runaway greenhouse effect.",
+      "expected_sources": [
+        "venus.txt"
+      ],
+      "required_patterns": [
+        "atmosphere",
+        "greenhouse|trap\\w* heat"
+      ],
+      "reply": "It is the hottest planet because its dense, carbon dioxide-rich atmosphere traps heat through a runaway greenhouse effect.",
+      "used_excerpt": true,
+      "retrieved_passages": [
+        {
+          "source": "venus.txt",
+          "passage": 1,
+          "similarity": 0.7631
+        },
+        {
+          "source": "venus.txt",
+          "passage": 3,
+          "similarity": 0.4589
+        },
+        {
+          "source": "uranus.txt",
+          "passage": 1,
+          "similarity": 0.4483
+        },
+        {
+          "source": "saturn.txt",
+          "passage": 1,
+          "similarity": 0.439
+        }
+      ],
+      "citations": [
+        1
+      ],
+      "cited_sources": [
+        "venus.txt"
+      ],
+      "source_recall": 1.0,
+      "expected_citations_covered": true,
+      "answer_check_passed": true,
+      "seconds": 0.42
+    },
+    {
+      "id": "Q03",
+      "question": "Why does Earth have seasons?",
+      "expected_answer": "Earth's axis is tilted, so each hemisphere receives different amounts of direct sunlight over the year.",
+      "expected_sources": [
+        "earth.txt"
+      ],
+      "required_patterns": [
+        "tilt",
+        "sunlight|sun's rays|solar heat"
+      ],
+      "reply": "Earth's axis is tilted by about 23.4 degrees. This tilt causes the seasons. When a hemisphere leans toward the Sun, it receives more direct sunlight and has summer.",
+      "used_excerpt": true,
+      "retrieved_passages": [
+        {
+          "source": "earth.txt",
+          "passage": 2,
+          "similarity": 0.5176
+        },
+        {
+          "source": "earth.txt",
+          "passage": 3,
+          "similarity": 0.3785
+        },
+        {
+          "source": "earth.txt",
+          "passage": 1,
+          "similarity": 0.3536
+        },
+        {
+          "source": "mars.txt",
+          "passage": 1,
+          "similarity": 0.3139
+        }
+      ],
+      "citations": [
+        1
+      ],
+      "cited_sources": [
+        "earth.txt"
+      ],
+      "source_recall": 1.0,
+      "expected_citations_covered": true,
+      "answer_check_passed": true,
+      "seconds": 0.56
+    },
+    {
+      "id": "Q04",
+      "question": "What causes the rusty red appearance of Mars?",
+      "expected_answer": "Iron minerals in Martian rock and dust oxidize, forming rust.",
+      "expected_sources": [
+        "mars.txt"
+      ],
+      "required_patterns": [
+        "iron",
+        "rust|oxid"
+      ],
+      "reply": "The Red Planet gets its distinctive color from iron minerals in its rocks and dust that have oxidized, forming rust.",
+      "used_excerpt": true,
+      "retrieved_passages": [
+        {
+          "source": "mars.txt",
+          "passage": 1,
+          "similarity": 0.6375
+        },
+        {
+          "source": "mars.txt",
+          "passage": 3,
+          "similarity": 0.3617
+        },
+        {
+          "source": "jupiter.txt",
+          "passage": 2,
+          "similarity": 0.3306
+        },
+        {
+          "source": "mars.txt",
+          "passage": 2,
+          "similarity": 0.2921
+        }
+      ],
+      "citations": [
+        1
+      ],
+      "cited_sources": [
+        "mars.txt"
+      ],
+      "source_recall": 1.0,
+      "expected_citations_covered": true,
+      "answer_check_passed": true,
+      "seconds": 0.49
+    },
+    {
+      "id": "Q05",
+      "question": "What are the names of the two moons of Mars?",
+      "expected_answer": "Phobos and Deimos.",
+      "expected_sources": [
+        "mars.txt"
+      ],
+      "required_patterns": [
+        "phobos",
+        "deimos"
+      ],
+      "reply": "Mars has two small moons named Phobos and Deimos.",
+      "used_excerpt": false,
+      "retrieved_passages": [
+        {
+          "source": "mars.txt",
+          "passage": 2,
+          "similarity": 0.7118
+        },
+        {
+          "source": "uranus.txt",
+          "passage": 3,
+          "similarity": 0.481
+        },
+        {
+          "source": "mars.txt",
+          "passage": 1,
+          "similarity": 0.4352
+        },
+        {
+          "source": "mars.txt",
+          "passage": 3,
+          "similarity": 0.4288
+        }
+      ],
+      "citations": [
+        1
+      ],
+      "cited_sources": [
+        "mars.txt"
+      ],
+      "source_recall": 1.0,
+      "expected_citations_covered": true,
+      "answer_check_passed": true,
+      "seconds": 0.44
+    },
+    {
+      "id": "Q06",
+      "question": "What is Jupiter's Great Red Spot?",
+      "expected_answer": "A giant, centuries-old storm on Jupiter.",
+      "expected_sources": [
+        "jupiter.txt"
+      ],
+      "required_patterns": [
+        "storm",
+        "centur|hundreds of years"
+      ],
+      "reply": "The Great Red Spot on Jupiter is a giant storm that has persisted for centuries.",
+      "used_excerpt": true,
+      "retrieved_passages": [
+        {
+          "source": "jupiter.txt",
+          "passage": 2,
+          "similarity": 0.776
+        },
+        {
+          "source": "jupiter.txt",
+          "passage": 1,
+          "similarity": 0.5233
+        },
+        {
+          "source": "jupiter.txt",
+          "passage": 3,
+          "similarity": 0.5225
+        },
+        {
+          "source": "mars.txt",
+          "passage": 1,
+          "similarity": 0.4543
+        }
+      ],
+      "citations": [
+        1
+      ],
+      "cited_sources": [
+        "jupiter.txt"
+      ],
+      "source_recall": 1.0,
+      "expected_citations_covered": true,
+      "answer_check_passed": true,
+      "seconds": 0.65
+    },
+    {
+      "id": "Q07",
+      "question": "What materials make up Saturn's rings?",
+      "expected_answer": "Mostly pieces of ice and rock, some coated with dust.",
+      "expected_sources": [
+        "saturn.txt"
+      ],
+      "required_patterns": [
+        "\\bice\\b",
+        "\\brocks?\\b"
+      ],
+      "reply": "Saturn's rings consist of billions of pieces of ice and rock, some coated with dust.",
+      "used_excerpt": true,
+      "retrieved_passages": [
+        {
+          "source": "saturn.txt",
+          "passage": 2,
+          "similarity": 0.767
+        },
+        {
+          "source": "saturn.txt",
+          "passage": 3,
+          "similarity": 0.5746
+        },
+        {
+          "source": "saturn.txt",
+          "passage": 1,
+          "similarity": 0.5426
+        },
+        {
+          "source": "uranus.txt",
+          "passage": 3,
+          "similarity": 0.4033
+        }
+      ],
+      "citations": [
+        1
+      ],
+      "cited_sources": [
+        "saturn.txt"
+      ],
+      "source_recall": 1.0,
+      "expected_citations_covered": true,
+      "answer_check_passed": true,
+      "seconds": 0.67
+    },
+    {
+      "id": "Q08",
+      "question": "Which planet rotates almost on its side and how tilted is it?",
+      "expected_answer": "Uranus. Its rotation axis is tilted about 97.77 degrees.",
+      "expected_sources": [
+        "uranus.txt"
+      ],
+      "required_patterns": [
+        "uranus",
+        "97\\.77|\\b98\\s*(?:degrees|°)"
+      ],
+      "reply": "The rotation axis of Uranus is tilted about 97.77 degrees.",
+      "used_excerpt": true,
+      "retrieved_passages": [
+        {
+          "source": "uranus.txt",
+          "passage": 2,
+          "similarity": 0.7097
+        },
+        {
+          "source": "earth.txt",
+          "passage": 2,
+          "similarity": 0.568
+        },
+        {
+          "source": "uranus.txt",
+          "passage": 3,
+          "similarity": 0.4752
+        },
+        {
+          "source": "mercury.txt",
+          "passage": 2,
+          "similarity": 0.4569
+        }
+      ],
+      "citations": [
+        1
+      ],
+      "cited_sources": [
+        "uranus.txt"
+      ],
+      "source_recall": 1.0,
+      "expected_citations_covered": true,
+      "answer_check_passed": true,
+      "seconds": 0.49
+    },
+    {
+      "id": "Q09",
+      "question": "How fast can the supersonic winds on Neptune blow, in kilometers per hour?",
+      "expected_answer": "More than 2,000 kilometers per hour.",
+      "expected_sources": [
+        "neptune.txt"
+      ],
+      "required_patterns": [
+        "2,?000",
+        "kilomet[er]+s per hour|km/h|km per hour"
+      ],
+      "reply": "The supersonic winds on Neptune blow at more than 2,000 kilometers per hour.",
+      "used_excerpt": false,
+      "retrieved_passages": [
+        {
+          "source": "neptune.txt",
+          "passage": 2,
+          "similarity": 0.6323
+        },
+        {
+          "source": "neptune.txt",
+          "passage": 1,
+          "similarity": 0.4373
+        },
+        {
+          "source": "neptune.txt",
+          "passage": 3,
+          "similarity": 0.3712
+        },
+        {
+          "source": "saturn.txt",
+          "passage": 1,
+          "similarity": 0.3166
+        }
+      ],
+      "citations": [
+        1
+      ],
+      "cited_sources": [
+        "neptune.txt"
+      ],
+      "source_recall": 1.0,
+      "expected_citations_covered": true,
+      "answer_check_passed": true,
+      "seconds": 0.62
+    },
+    {
+      "id": "Q10",
+      "question": "Compare the length of Mercury's year with the length of Venus's year, both in Earth days.",
+      "expected_answer": "Mercury's year is about 88 Earth days and Venus's is about 225 Earth days.",
+      "expected_sources": [
+        "mercury.txt",
+        "venus.txt"
+      ],
+      "required_patterns": [
+        "\\b88\\b",
+        "\\b225\\b",
+        "days"
+      ],
+      "reply": "In its elongated orbit, Mercury circles the Sun in about 88 Earth days. Venus orbits the Sun in about 225 Earth days.",
+      "used_excerpt": true,
+      "retrieved_passages": [
+        {
+          "source": "mercury.txt",
+          "passage": 2,
+          "similarity": 0.5604
+        },
+        {
+          "source": "venus.txt",
+          "passage": 3,
+          "similarity": 0.5598
+        },
+        {
+          "source": "mars.txt",
+          "passage": 3,
+          "similarity": 0.4894
+        },
+        {
+          "source": "venus.txt",
+          "passage": 1,
+          "similarity": 0.4493
+        }
+      ],
+      "citations": [
+        1,
+        2
+      ],
+      "cited_sources": [
+        "mercury.txt",
+        "venus.txt"
+      ],
+      "source_recall": 1.0,
+      "expected_citations_covered": true,
+      "answer_check_passed": true,
+      "seconds": 0.8
+    },
+    {
+      "id": "Q11",
+      "question": "At what temperature does water freeze on the Celsius scale?",
+      "expected_answer": null,
+      "expected_sources": [],
+      "required_patterns": [],
+      "reply": "I couldn't find enough information in the documents to answer that.",
+      "used_excerpt": false,
+      "retrieved_passages": [
+        {
+          "source": "mercury.txt",
+          "passage": 3,
+          "similarity": 0.3834
+        },
+        {
+          "source": "earth.txt",
+          "passage": 2,
+          "similarity": 0.2219
+        },
+        {
+          "source": "venus.txt",
+          "passage": 1,
+          "similarity": 0.213
+        },
+        {
+          "source": "mercury.txt",
+          "passage": 1,
+          "similarity": 0.1476
+        }
+      ],
+      "citations": [],
+      "cited_sources": [],
+      "source_recall": null,
+      "expected_citations_covered": null,
+      "answer_check_passed": true,
+      "seconds": 0.04
+    },
+    {
+      "id": "Q12",
+      "question": "Who was the first astronaut to walk on the Moon?",
+      "expected_answer": null,
+      "expected_sources": [],
+      "required_patterns": [],
+      "reply": "I couldn't find enough information in the documents to answer that.",
+      "used_excerpt": false,
+      "retrieved_passages": [
+        {
+          "source": "mars.txt",
+          "passage": 2,
+          "similarity": 0.2352
+        },
+        {
+          "source": "neptune.txt",
+          "passage": 3,
+          "similarity": 0.2108
+        },
+        {
+          "source": "uranus.txt",
+          "passage": 3,
+          "similarity": 0.2019
+        },
+        {
+          "source": "earth.txt",
+          "passage": 3,
+          "similarity": 0.2008
+        }
+      ],
+      "citations": [],
+      "cited_sources": [],
+      "source_recall": null,
+      "expected_citations_covered": null,
+      "answer_check_passed": true,
+      "seconds": 0.05
+    }
+  ]
+}

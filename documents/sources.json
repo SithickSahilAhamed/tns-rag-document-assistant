@@ -1,0 +1,10 @@
+{
+  "mercury.txt": {"title": "NASA Science | Mercury Facts", "url": "https://science.nasa.gov/mercury/facts/"},
+  "venus.txt": {"title": "NASA Science | Venus Facts", "url": "https://science.nasa.gov/venus/venus-facts/"},
+  "earth.txt": {"title": "NASA Science | Earth Facts", "url": "https://science.nasa.gov/earth/facts/"},
+  "mars.txt": {"title": "NASA Science | Mars Facts", "url": "https://science.nasa.gov/mars/facts/"},
+  "jupiter.txt": {"title": "NASA Science | Jupiter Facts", "url": "https://science.nasa.gov/jupiter/jupiter-facts/"},
+  "saturn.txt": {"title": "NASA Science | Saturn Facts", "url": "https://science.nasa.gov/saturn/facts/"},
+  "uranus.txt": {"title": "NASA Science | Uranus Facts", "url": "https://science.nasa.gov/uranus/facts/"},
+  "neptune.txt": {"title": "NASA Science | Neptune Facts", "url": "https://science.nasa.gov/neptune/neptune-facts/"}
+}

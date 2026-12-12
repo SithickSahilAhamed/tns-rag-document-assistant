@@ -1,0 +1,60 @@
+[
+  {
+    "id": "Q01", "question": "How long does Mercury take to travel once around the Sun?",
+    "expected_answer": "About 88 Earth days.", "expected_sources": ["mercury.txt"],
+    "required_patterns": ["\\b88\\b", "days"]
+  },
+  {
+    "id": "Q02", "question": "What makes Venus the hottest planet?",
+    "expected_answer": "Its dense, carbon dioxide-rich atmosphere traps heat through a runaway greenhouse effect.", "expected_sources": ["venus.txt"],
+    "required_patterns": ["atmosphere", "greenhouse|trap\\w* heat"]
+  },
+  {
+    "id": "Q03", "question": "Why does Earth have seasons?",
+    "expected_answer": "Earth's axis is tilted, so each hemisphere receives different amounts of direct sunlight over the year.", "expected_sources": ["earth.txt"],
+    "required_patterns": ["tilt", "sunlight|sun's rays|solar heat"]
+  },
+  {
+    "id": "Q04", "question": "What causes the rusty red appearance of Mars?",
+    "expected_answer": "Iron minerals in Martian rock and dust oxidize, forming rust.", "expected_sources": ["mars.txt"],
+    "required_patterns": ["iron", "rust|oxid"]
+  },
+  {
+    "id": "Q05", "question": "What are the names of the two moons of Mars?",
+    "expected_answer": "Phobos and Deimos.", "expected_sources": ["mars.txt"],
+    "required_patterns": ["phobos", "deimos"]
+  },
+  {
+    "id": "Q06", "question": "What is Jupiter's Great Red Spot?",
+    "expected_answer": "A giant, centuries-old storm on Jupiter.", "expected_sources": ["jupiter.txt"],
+    "required_patterns": ["storm", "centur|hundreds of years"]
+  },
+  {
+    "id": "Q07", "question": "What materials make up Saturn's rings?",
+    "expected_answer": "Mostly pieces of ice and rock, some coated with dust.", "expected_sources": ["saturn.txt"],
+    "required_patterns": ["\\bice\\b", "\\brocks?\\b"]
+  },
+  {
+    "id": "Q08", "question": "Which planet rotates almost on its side and how tilted is it?",
+    "expected_answer": "Uranus. Its rotation axis is tilted about 97.77 degrees.", "expected_sources": ["uranus.txt"],
+    "required_patterns": ["uranus", "97\\.77|\\b98\\s*(?:degrees|°)"]
+  },
+  {
+    "id": "Q09", "question": "How fast can the supersonic winds on Neptune blow, in kilometers per hour?",
+    "expected_answer": "More than 2,000 kilometers per hour.", "expected_sources": ["neptune.txt"],
+    "required_patterns": ["2,?000", "kilomet[er]+s per hour|km/h|km per hour"]
+  },
+  {
+    "id": "Q10", "question": "Compare the length of Mercury's year with the length of Venus's year, both in Earth days.",
+    "expected_answer": "Mercury's year is about 88 Earth days and Venus's is about 225 Earth days.", "expected_sources": ["mercury.txt", "venus.txt"],
+    "required_patterns": ["\\b88\\b", "\\b225\\b", "days"]
+  },
+  {
+    "id": "Q11", "question": "At what temperature does water freeze on the Celsius scale?",
+    "expected_answer": null, "expected_sources": [], "required_patterns": []
+  },
+  {
+    "id": "Q12", "question": "Who was the first astronaut to walk on the Moon?",
+    "expected_answer": null, "expected_sources": [], "required_patterns": []
+  }
+]
