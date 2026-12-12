@@ -1,0 +1,56 @@
+<div class="orbit" aria-label="Orbit workspace">
+  <aside class="library" id="orbit-library" aria-label="Document library">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><span></span></span>
+      <div><div class="brand-name">Orbit</div><div class="brand-caption">Document Q&amp;A</div></div>
+    </div>
+    <button class="new-chat" type="button"><span aria-hidden="true">+</span> New chat</button>
+    <nav class="library-nav" aria-labelledby="library-title">
+      <h2 id="library-title">Library <span class="library-count"></span></h2>
+      <ul class="document-list"></ul>
+    </nav>
+    <a class="library-footer" href="https://science.nasa.gov/solar-system/planets/" target="_blank" rel="noopener noreferrer">NASA Science collection <span aria-hidden="true">↗</span></a>
+  </aside>
+
+  <header class="topbar">
+    <button class="utility-button library-toggle" type="button" aria-controls="orbit-library" aria-expanded="false">Library</button>
+    <div class="breadcrumb"><span>Workspace</span><span class="breadcrumb-slash" aria-hidden="true">/</span><strong class="workspace-name">Solar system</strong></div>
+    <button class="utility-button sources-toggle" type="button" aria-controls="orbit-sources" aria-expanded="false">Sources</button>
+    <span class="workspace-indicator"><span aria-hidden="true"></span> Local workspace</span>
+  </header>
+
+  <main class="chat" aria-label="Document chat">
+    <div class="chat-scroll">
+      <section class="welcome">
+        <div class="hero">
+          <img class="hero-image" src="./app/static/saturn-cassini.jpg" alt="" fetchpriority="high">
+          <div class="hero-content">
+            <p class="hero-label"><span aria-hidden="true"></span><span class="hero-label-text">THE SOLAR SYSTEM</span></p>
+            <h1>Ask the<br>solar system.</h1>
+            <p class="hero-description">Explore eight planets through NASA reference documents. Every cited passage is one click away.</p>
+          </div>
+          <a class="photo-credit" href="https://science.nasa.gov/photojournal/the-greatest-saturn-portrait-yet/" target="_blank" rel="noopener noreferrer">Saturn by Cassini <span aria-hidden="true">↗</span></a>
+        </div>
+        <section class="suggestions" aria-labelledby="suggestions-title">
+          <h2 id="suggestions-title">Try a question</h2>
+          <div class="suggestion-grid"></div>
+        </section>
+      </section>
+      <section class="conversation" aria-label="Conversation" aria-live="polite" hidden></section>
+    </div>
+    <div class="composer-area">
+      <p class="notice" role="alert" hidden></p>
+      <form class="composer">
+        <textarea rows="1" aria-label="Your question" placeholder="Ask about planets or space…" required></textarea>
+        <button class="send" type="submit" aria-label="Send question" title="Send question" disabled>↑</button>
+      </form>
+      <div class="composer-help"><span>Answers use the documents in your library.</span><span class="keyboard-hint"><kbd>↵</kbd> to send</span></div>
+    </div>
+  </main>
+
+  <aside class="sources" id="orbit-sources" aria-labelledby="sources-title">
+    <div class="sources-heading"><h2 id="sources-title">Sources</h2><span class="source-count"></span><button class="close-sources" type="button" aria-label="Close sources">×</button></div>
+    <div class="sources-body"></div>
+  </aside>
+  <button class="panel-overlay" type="button" aria-label="Close panel" hidden></button>
+</div>

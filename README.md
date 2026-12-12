@@ -14,7 +14,11 @@ ollama pull smollm2:135m-instruct-q4_K_M
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-Open [http://localhost:8501](http://localhost:8501) and try “What are Saturn's rings made of?” Open the source below the answer to inspect the passage and follow the link to NASA. Each question is processed independently, so include the planet's name when asking a follow-up.
+Open [http://localhost:8501](http://localhost:8501) and try “What are Saturn's rings made of?” Select a citation to inspect its passage in the Sources panel, or select a planet in the library to read its reference. Each question is processed independently, so include the planet's name when asking a follow-up.
+
+The solar-system demo accepts questions about planets and space. Greetings and unrelated messages get a prompt to ask an astronomy question. Answers still depend on evidence in the bundled planet references.
+
+The demo uses the [Cassini portrait of Saturn](https://science.nasa.gov/photojournal/the-greatest-saturn-portrait-yet/), credited to NASA/JPL/Space Science Institute.
 
 On macOS or Linux, use `.venv/bin/python` as the virtual environment's Python executable. The two model downloads total about 151 MB. Once dependencies and weights are available, answering questions requires only the local Ollama server.
 

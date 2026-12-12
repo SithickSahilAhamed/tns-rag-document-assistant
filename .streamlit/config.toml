@@ -1,11 +1,10 @@
 [theme]
 base = "light"
-primaryColor = "#176655"
-backgroundColor = "#FCFCF8"
-secondaryBackgroundColor = "#E9F2EB"
-textColor = "#142820"
+primaryColor = "#5C3CC4"
+backgroundColor = "#F8F8FC"
+secondaryBackgroundColor = "#F3F2F8"
+textColor = "#201C33"
 font = "sans serif"
-headingFont = "serif"
 
 [browser]
 gatherUsageStats = false
@@ -13,3 +12,4 @@ gatherUsageStats = false
 [server]
 address = "127.0.0.1"
 headless = true
+enableStaticServing = true
