@@ -15,6 +15,8 @@ import faiss
 import numpy as np
 from pypdf import PdfReader
 
+from sample_library import ABSTENTION, MAX_QUESTION_LENGTH
+
 ROOT = Path(__file__).resolve().parent
 DEFAULT_DOCUMENTS = ROOT / "documents"
 CACHE_DIR = ROOT / ".rag-cache"
@@ -25,8 +27,6 @@ OVERLAP_WORDS = 20
 TOP_K = 4
 MIN_SIMILARITY = 0.40
 MIN_TERM_COVERAGE = 0.55
-MAX_QUESTION_LENGTH = 600
-ABSTENTION = "I couldn't find enough information in the documents to answer that."
 COMMON_WORDS = set("about after also and are because before can for from has have into its most one some than that the their them these they this through was were when which while with".split())
 ANSWER_EXAMPLES = """Passage: Ada moved to Paris in 2014 to study physics. In 2021 she moved to Lyon.
 Question: When did Ada move to Paris?

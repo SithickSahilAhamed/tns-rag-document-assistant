@@ -20,6 +20,12 @@ The solar-system demo accepts questions about planets and space. Greetings and u
 
 The demo uses the [Cassini portrait of Saturn](https://science.nasa.gov/photojournal/the-greatest-saturn-portrait-yet/), credited to NASA/JPL/Space Science Institute.
 
+## Netlify demo
+
+The [hosted Orbit demo](https://tnsplanet.netlify.app/) uses the same interface and bundled library. In the web version, the browser searches the reference passages and quotes the best matches with citations. It can use MiniLM for semantic search when the browser model finishes loading. Questions are processed on the device, and the first visit may download model files from Hugging Face.
+
+Netlify runs `python build_netlify.py` and publishes `dist/`. This build uses the Python standard library. To preview it locally, run the build and then `python -m http.server 8000 --bind 127.0.0.1 --directory dist`.
+
 On macOS or Linux, use `.venv/bin/python` as the virtual environment's Python executable. The two model downloads total about 151 MB. Once dependencies and weights are available, answering questions requires only the local Ollama server.
 
 ## How it works

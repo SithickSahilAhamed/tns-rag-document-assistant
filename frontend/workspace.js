@@ -57,6 +57,7 @@ export default function renderOrbit({ parentElement, data, setTriggerValue }) {
   }
 
   root.classList.toggle("sample", data.sample);
+  find(".workspace-mode").textContent = data.hosted ? "Web workspace" : "Local workspace";
   find(".workspace-name").textContent = data.sample ? "Solar system" : "Documents";
   find(".hero-label-text").textContent = data.sample ? "THE SOLAR SYSTEM" : "DOCUMENT LIBRARY";
   const heading = find("h1");

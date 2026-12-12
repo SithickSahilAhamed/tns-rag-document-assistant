@@ -4,3 +4,8 @@ __pycache__/
 .rag-cache/
 *.pyc
 evaluation/reproduction.json
+dist/
+.netlify/
+
+# Local Netlify folder
+.netlify
